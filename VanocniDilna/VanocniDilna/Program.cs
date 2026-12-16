@@ -33,5 +33,7 @@ class Program
         {
             Console.WriteLine(i + " " + darky[i - 1]);
         }
+        Console.WriteLine("Pocet dárků:" + pocetDarku);
+        Console.ReadLine();
     }
 }

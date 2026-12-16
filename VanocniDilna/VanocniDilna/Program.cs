@@ -28,5 +28,10 @@ class Program
                 tmp = true;
             }
         }
+        
+        for (int i = 1; i <= darky.Count; i++)
+        {
+            Console.WriteLine(i + " " + darky[i - 1]);
+        }
     }
 }

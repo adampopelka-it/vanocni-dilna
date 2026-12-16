@@ -1,4 +1,6 @@
-﻿namespace VanocniDilna;
+﻿using System.Text;
+
+namespace VanocniDilna;
 
 class Program
 {
@@ -6,5 +8,25 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
+        
+        List<string> darky = new List<string>();
+        int pocetDarku = 0;
+        bool tmp = false;
+        string inputDarek = " ";
+        
+        while (!tmp)
+        {
+            Console.Write("Co má Ježíšek nadělit? ");
+            inputDarek = Console.ReadLine();
+            if (inputDarek.Length > 0)
+            {
+                darky.Add(inputDarek);
+                pocetDarku++;
+            }
+            else
+            {
+                tmp = true;
+            }
+        }
     }
 }
